@@ -1,0 +1,77 @@
+[
+  {
+    "file": "invoice_001.pdf",
+    "invoice": {
+      "supplier": "Suministros Oficina Llobregat S.L.",
+      "tax_id": "B00000018",
+      "number": "2026-0412",
+      "issue_date": "2026-12-02",
+      "net_amount": "432.00",
+      "vat_rate": "21",
+      "vat_amount": "90.72",
+      "total": "522.72"
+    },
+    "expected_errors": []
+  },
+  {
+    "file": "invoice_002.pdf",
+    "invoice": {
+      "supplier": "Limpiezas Mar Azul S.L.",
+      "tax_id": "B00000026",
+      "number": "LMA-1187",
+      "issue_date": "2026-12-05",
+      "net_amount": "745.00",
+      "vat_rate": "21",
+      "vat_amount": "156.45",
+      "total": "901.45"
+    },
+    "expected_errors": []
+  },
+  {
+    "file": "invoice_003.pdf",
+    "invoice": {
+      "supplier": "Catering La Encina S.L.",
+      "tax_id": "B00000034",
+      "number": "F26/0093",
+      "issue_date": "2026-12-11",
+      "net_amount": "420.00",
+      "vat_rate": "10",
+      "vat_amount": "42.00",
+      "total": "462.00"
+    },
+    "expected_errors": []
+  },
+  {
+    "file": "invoice_004.pdf",
+    "invoice": {
+      "supplier": "Limpiezas Mar Azul S.L.",
+      "tax_id": "B00000026",
+      "number": "LMA-1203",
+      "issue_date": "2026-12-18",
+      "net_amount": "640.00",
+      "vat_rate": "21",
+      "vat_amount": "143.40",
+      "total": "783.40"
+    },
+    "expected_errors": [
+      "vat_amount_mismatch"
+    ]
+  },
+  {
+    "file": "invoice_005.pdf",
+    "invoice": {
+      "supplier": "Suministros Oficina Llobregat S.L.",
+      "tax_id": "B00000018",
+      "number": "2026-0412",
+      "issue_date": "2026-12-02",
+      "net_amount": "432.00",
+      "vat_rate": "21",
+      "vat_amount": "90.72",
+      "total": "522.72"
+    },
+    "expected_errors": [
+      "duplicate_invoice"
+    ],
+    "duplicate_of": "invoice_001.pdf"
+  }
+]

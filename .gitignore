@@ -9,3 +9,9 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+*.zip
+GUIA-*.md
+prompt-asistente-serverless.md
+practice-notes/
+EMPIEZA-AQUI.md
